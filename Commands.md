@@ -46,3 +46,18 @@ You can import standard libraries and any library reachable from the directory w
 "wolf" : String
 ```
 You can import your modules too, so if you create a module named MyThing in your project, you can say import MyThing in the REPL and get access to all the values it exposes.
+
+## Elm-Reactor
+Interactive developemt tool that makes it easier to develop Elm programas. Key features include:
+* Automatically compile any elm program
+* Compatible with any editor 
+###Use 
+Navigate to the Elm project you want to work on. A great proyect to get started with is elm-architecture-tutorial which contains some simple programs that should be fun to debug.
+
+In the root of your Elm proyect start reactor with:
+```
+elm-reactor
+```
+Now open `http://localhost:8000` in your browser. You should see a navigation page for your project.
+
+Click on any file to see what it looks like. For example, you can navigate to an Elm file like examples/1-button.elm and try it out. If you modify the file, you can just refresh that page and see the new version!
