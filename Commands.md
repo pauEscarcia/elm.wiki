@@ -51,6 +51,7 @@ You can import your modules too, so if you create a module named MyThing in your
 Interactive developemt tool that makes it easier to develop Elm programas. Key features include:
 * Automatically compile any elm program
 * Compatible with any editor 
+
 ###Use 
 Navigate to the Elm project you want to work on. A great proyect to get started with is elm-architecture-tutorial which contains some simple programs that should be fun to debug.
 
