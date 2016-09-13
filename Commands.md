@@ -74,3 +74,19 @@ elm-make Main.elm --output=main.html
 Notable flags:
 
 * `--warn` prints warnings to improve code quality
+
+##Elm-package
+`elm-package` downloads and publishes packages from our package catalog. As community members solve problems in a nice way, they share their code in the package catalog for anyone to use!
+
+Say you want to use evancz/elm-http and NoRedInk/elm-decode-pipeline to make HTTP requests to a server and turn the resulting JSON into Elm values. You would say:
+```
+elm-package install evancz/elm-http
+elm-package install NoRedInk/elm-decode-pipeline
+```
+This will add the dependencies to your `elm-package.json` file that describes your project. (Or create it if you do not have one yet!) More information about all this here!
+
+**Notable commands:**
+* `install`: install the dependencies in elm-package.json
+* `publish`: publish your library to the Elm Package Catalog
+* `bump`: bump version numbers based on API changes
+* `diff`: get the difference between two APIs
