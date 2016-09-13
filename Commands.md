@@ -62,3 +62,15 @@ elm-reactor
 Now open `http://localhost:8000` in your browser. You should see a navigation page for your project.
 
 Click on any file to see what it looks like. For example, you can navigate to an Elm file like examples/1-button.elm and try it out. If you modify the file, you can just refresh that page and see the new version!
+
+##Elm-make
+`elm-make` builds Elm projects. It can compile Elm code to HTML or JavaScript. It is the most general way to compile Elm code, so if your project becomes too advanced for `elm-reactor`, you will want to start using `elm-make` directly.
+
+Say you want to compile `Main.elm` to an HTML file named `main.html`. You would run this command:
+```
+elm-make Main.elm --output=main.html
+```
+**Notable flags:**
+Notable flags:
+
+* `--warn` prints warnings to improve code quality
