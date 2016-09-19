@@ -51,3 +51,43 @@ This section builds on the basic pattern we have seen so far, giving you the abi
 * **Subscriptions** — A subscription lets you register that you are interested in something. Maybe you want to hear about geolocation changes? Maybe you want to hear all the messages coming in on a web socket? Subscriptions let you sit passively and only get updates when they exist.
 
 Together, commands and subscriptions make it possible for your Elm components to talk to the outside world. But how do these new concepts fit into what we already know?
+
+##Extending the Architecture Skeleton
+So far our architecture skeleton has focused on creating Model types and update and view functions. To handle commands and subscriptions, we need to extend the basic architecture skeleton a little bit:
+```
+-- MODEL
+
+type alias Model =
+  { ...
+  }
+
+
+-- UPDATE
+
+type Msg = Submit | ...
+
+update : Msg -> Model -> (Model, Cmd Msg)
+update msg model =
+  ...
+
+
+-- VIEW
+
+view : Model -> Html Msg
+view model =
+  ...
+
+
+-- SUBSCRIPTIONS
+
+subscriptions : Model -> Sub Msg
+subscriptions model =
+  ...
+
+
+-- INIT
+
+init : (Model, Cmd Msg)
+init =
+  ...
+```
